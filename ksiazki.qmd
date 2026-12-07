@@ -1,0 +1,12 @@
+---
+title: Książki
+---
+
+1. Grębosz J.: Symfonia C++ Standard. Edition 2000, 2009.
+2. Prata S.: Szkoła programowania. Język C. Helion.
+3. Harris S., Ross J.: Algorytmy od podstaw. Helion.
+4. Wróblewski P.: Algorytmy, struktury danych i techniki programowania. Helion.
+5. Programowanie w C. Wikibooks. http://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf
+6. Pyszczuk A.: Programowanie w języku C. http://www.arturpyszczuk.pl/files/c/pwc.pdf
+7. 
+
